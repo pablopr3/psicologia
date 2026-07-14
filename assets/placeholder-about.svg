@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" role="img" aria-label="Retrato ilustrado de ejemplo">
+  <rect width="640" height="760" fill="#F8F1E3"/>
+  <path d="M320 40c130 0 250 78 268 210 18 135-42 285-140 380-84 82-216 90-316 30C30 598-14 462 26 330 70 182 190 40 320 40z" fill="#EFDFC4"/>
+  <circle cx="320" cy="300" r="118" fill="#E8B29B"/>
+  <path d="M320 150c-88 0-140 62-140 146 0 26 6 48 17 68-13-88 40-132 123-132s136 44 123 132c11-20 17-42 17-68 0-84-52-146-140-146z" fill="#2E3B52"/>
+  <path d="M180 235c-30 66-22 163 22 211M460 235c30 66 22 163-22 211" stroke="#2E3B52" stroke-width="30" stroke-linecap="round" fill="none"/>
+  <path d="M120 760c18-176 102-260 200-260s182 84 200 260z" fill="#EE5A6F"/>
+  <circle cx="286" cy="300" r="10" fill="#2E3B52"/>
+  <circle cx="354" cy="300" r="10" fill="#2E3B52"/>
+  <path d="M296 352c14 12 34 12 48 0" stroke="#2E3B52" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <g fill="#F2B33D"><circle cx="118" cy="150" r="7"/><circle cx="540" cy="190" r="9"/><circle cx="560" cy="560" r="7"/></g>
+  <g fill="#F2A0B5"><circle cx="90" cy="420" r="8"/><circle cx="520" cy="120" r="6"/></g>
+</svg>
